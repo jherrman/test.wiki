@@ -1,1 +1,1 @@
-Empty sidebar
+Empty sidebar...or is it?
